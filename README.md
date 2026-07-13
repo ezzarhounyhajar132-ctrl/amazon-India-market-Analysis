@@ -143,6 +143,32 @@ Features:
 
 ---
 
+## Recommendations
+
+Pricing:
+
+Electronics sellers should monitor competitor pricing closely given the significant price premium over all other categories
+Expanding the Budget (<₹500) segment — currently only 13.29% of products — could drive higher volume and reach price-sensitive customers
+
+Discounts:
+
+HomeImprovement sellers should evaluate whether 58% average discounts are sustainable or signal slow-moving inventory that needs better demand forecasting
+Other categories should follow the Toys&Games model — focus on product quality over discounting to drive customer satisfaction
+
+Ratings:
+
+Car&Motorbike sellers should prioritize addressing common customer complaints to improve the lowest avg rating of 3.8 in the catalog
+Categories with ratings below 4.0 should invest in better product descriptions and quality control to align with customer expectations
+
+Catalog:
+
+OfficeProducts represents a significant market gap with only 29 products — sellers and Amazon should consider expanding this category
+Amazon should leverage its own brand dominance (Amazon Basics) in accessories to expand into underrepresented categories
+
+Overall:
+
+Product quality and catalog coverage matter more than discounting on Amazon India — sellers who focus on customer satisfaction over price cuts consistently achieve better ratings and engagement
+
 ## Notes
 
 - The dataset is a product catalog, not a transactional sales dataset — no order IDs, dates, or quantities sold are available, which limits revenue analysis.
