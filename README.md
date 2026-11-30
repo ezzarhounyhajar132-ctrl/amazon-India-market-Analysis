@@ -138,7 +138,7 @@ Features:
 - All categories maintain consistently strong ratings between 3.8 and 4.3 out of 5
 - Amazon Basics High Speed HDMI Cable is the most reviewed product with 426,973 ratings
 - Home&Kitchen dominates with 436 products — 38% of the entire catalog
-- 44.74% of products fall in the Premium (>₹2,000) range — Amazon India skews premium
+- Mid is the largest segment at 44.74%, premium is 41.96%, budget only 13.29%. So 86.7% of products are mid or premium
 - OfficeProducts is the smallest category with only 29 products
 
 ---
