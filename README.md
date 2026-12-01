@@ -43,7 +43,7 @@ The dataset was sourced from [Kaggle — Amazon Sales Dataset](https://www.kaggl
 
 - Total Raw Products: 1,465
 - Total Clean Products: 1,151
-- Total Categories: 8
+- Total Categories: 9
 - Price Range: ₹150 — ₹125,000
 - Discount Range: 0% — 94%
 - Rating Range: 2.0 — 5.0
@@ -133,7 +133,7 @@ Features:
 
 - Electronics leads with ₹9,719 average price — 2.3x higher than the overall average
 - HomeImprovement offers the steepest discounts at 58% average
-- Toys&Games has 0% average discount yet maintains the highest rating of 4.3
+- Toys&Games has 0% average discount yet maintains the highest rating of 4.3 tied for the highest
 - No strong correlation found between discount level and customer rating
 - All categories maintain consistently strong ratings between 3.8 and 4.3 out of 5
 - Amazon Basics High Speed HDMI Cable is the most reviewed product with 426,973 ratings
